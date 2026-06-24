@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>United States Military Command</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Fondo: Bandera ondulada */
+        body {
+            background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_States_%28waving%29.svg/1920px-Flag_of_the_United_States_%28waving%29.svg.png') center center / cover no-repeat fixed;
+            position: relative;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.87);
+            z-index: -1;
+        }
+
+        header {
+            background-color: #0A2342;
+            color: #ffffff;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 5px solid #B22234;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .escudo {
+            width: 130px;
+            height: auto;
+            margin-bottom: 12px;
+        }
+
+        nav {
+            background-color: #163A69;
+            padding: 14px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        nav a {
+            color: #ffffff;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #FFC107;
+            text-decoration: underline;
+        }
+
+        .contenido {
+            max-width: 1050px;
+            margin: 25px auto;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+            border-left: 4px solid #B22234;
+        }
+
+        h2 {
+            color: #0A2342;
+            border-bottom: 2px solid #B22234;
+            padding-bottom: 8px;
+            margin: 22px 0 18px;
+            text-align: center;
+        }
+
+        .rama {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+            border-left: 4px solid #0A2342;
+        }
+
+        .rama-texto {
+            flex: 1;
+        }
+
+        .rama h3 {
+            color: #B22234;
+            margin-bottom: 8px;
+            font-size: 20px;
+        }
+
+        .lema {
+            font-style: italic;
+            color: #163A69;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .rama img {
+            width: 120px;
+            height: auto;
+            flex-shrink: 0;
+            border-radius: 4px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+            background: white;
+            padding: 4px;
+        }
+
+        .boton-discord {
+            display: block;
+            width: fit-content;
+            margin: 30px auto 10px;
+            padding: 16px 32px;
+            background: linear-gradient(90deg, #B22234 0%, #ffffff 50%, #0A2342 100%);
+            background-size: 200% auto;
+            color: #000000;
+            font-weight: bold;
+            font-size: 19px;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.3);
+            transition: all 0.4s ease;
+            border: 2px solid #0A2342;
+        }
+
+        .boton-discord:hover {
+            background-position: right center;
+            box-shadow: 0 0 18px #FFC107, 0 0 30px #B22234, 0 0 40px #0A2342;
+            transform: scale(1.05);
+            color: #ffffff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0A2342;
+            color: #ffffff;
+            margin-top: 30px;
+            border-top: 3px solid #FFC107;
+            box-shadow: 0 -2px 8px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Great_Seal_of_the_United_States_%28obverse%29.svg/800px-Great_Seal_of_the_United_States_%28obverse%29.svg.png" alt="Great Seal of the United States" class="escudo">
+    <h1>United States Military Command</h1>
+    <p>"Defense, Leadership, Honor" • Comando Militar de los Estados Unidos</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#informacion">Información</a>
+    <a href="#ramas">Ramas</a>
+    <a href="#reglamento">Reglamento</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="contenido" id="inicio">
+    <h2>Bienvenidos</h2>
+    <p>Esta es la página oficial del <strong>United States Military Command</strong>. Somos una comunidad dedicada al rol militar con disciplina, realismo y respeto. Aquí encontrarás toda la información sobre nuestra organización, fuerzas especiales, normativas y cómo formar parte de esta estructura de élite.</p>
+</div>
+
+<div class="contenido" id="informacion">
+    <h2>Sobre Nuestro Servidor</h2>
+    <p>Somos un servidor de <strong>idioma español</strong> enfocado en la simulación militar de alta calidad. Nos desplegamos y operamos en la plataforma <strong>Battlegrounds Military 5 (BRM5)</strong>, donde contamos con contenido propio:</p>
+    <ul style="margin: 15px 0 15px 35px;">
+        <li>✅ Diseño y uso de <strong>uniformes exclusivos</strong> para cada rango y unidad</li>
+        <li>✅ Mapas personalizados creados para nuestras operaciones y entrenamientos</li>
+        <li>✅ Ambiente serio, organizado y totalmente en español</li>
+        <li>✅ Operaciones diarias, entrenamientos y misiones coordinadas</li>
+    </ul>
+    <p>Buscamos mantener el realismo y el compañerismo, respetando siempre la jerarquía y los valores militares.</p>
+</div>
+
+<div class="contenido" id="mision">
+    <h2>Nuestra Misión</h2>
+    <ul>
+        <li>Planificar y ejecutar operaciones de alto riesgo y especializadas</li>
+        <li>Garantizar la seguridad y defensa en cualquier entorno y terreno</li>
+        <li>Mantener entrenamiento constante y disciplina de élite</li>
+        <li>Actuar con honor, lealtad y profesionalismo en cada misión</li>
+    </ul>
+</div>
+
+<div class="contenido" id="ramas">
+    <h2>Ramas de Fuerzas Especiales</h2>
+
+    <!-- Delta Force con la imagen que pediste -->
+    <div class="rama">
+        <img src="https://th.bing.com/th/id/R.b3e55b0ae685f88ff733b5813acdcda6?rik=sd2POdbNLbrGCg&pid=ImgRaw&r=0" alt="Delta Force">
+        <div class="rama-texto">
+            <p class="lema">Sine Pari</p>
+            <h3>Delta Force</h3>
+            <p>Unidad de operaciones especiales de élite, encargada de misiones de alto riesgo, contraterrorismo, rescate de rehenes y operaciones encubiertas en cualquier parte del mundo.</p>
+        </div>
+    </div>
+
+    <!-- 75th Ranger Regiment -->
+    <div class="rama">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/75th_Ranger_Regiment_CSIB.svg/400px-75th_Ranger_Regiment_CSIB.svg.png" alt="Army Rangers">
+        <div class="rama-texto">
+            <p class="lema">Rangers Lead The Way</p>
+            <h3>United States Army Rangers</h3>
+            <p>Fuerza de infantería ligera de élite, entrenada para asaltos, reconocimiento y operaciones en terrenos difíciles, siempre a la vanguardia de cualquier operación.</p>
+        </div>
+    </div>
+
+    <!-- DEVGRU / Navy SEALs -->
+    <div class="rama">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/US_Naval_Special_Warfare_Development_Group_insignia.svg/400px-US_Naval_Special_Warfare_Development_Group_insignia.svg.png" alt="Naval Special Warfare Development Group">
+        <div class="rama-texto">
+            <p class="lema">Ready to Lead, Ready to Follow</p>
+            <h3>Navy Special Warfare Development Group</h3>
+            <p>Unidad de élite de la Armada, especializada en operaciones marítimas, contraterrorismo, infiltración y misiones especiales en cualquier entorno acuático o terrestre.</p>
+        </div>
+    </div>
+
+    <!-- 160th SOAR - Night Stalkers -->
+    <div class="rama">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/160th_Special_Operations_Aviation_Regiment_Insignia.svg/400px-160th_Special_Operations_Aviation_Regiment_Insignia.svg.png" alt="Night Stalkers">
+        <div class="rama-texto">
+            <p class="lema">Night Stalkers Don't Quit</p>
+            <h3>160th Special Operations Aviation Regiment</h3>
+            <p>Unidad de aviación especial, encargada de transportar y apoyar a las fuerzas de élite, operando de noche y en condiciones extremas sin fallar en la misión.</p>
+        </div>
+    </div>
+</div>
+
+<div class="contenido" id="reglamento">
+    <h2>Reglamento General</h2>
+    <ul>
+        <li>Respetar estrictamente la cadena de mando y a todos los integrantes</li>
+        <li>Mantener disciplina y conducta ejemplar en todo momento</li>
+        <li>Cumplir con entrenamientos, instrucciones y servicios asignados</li>
+        <li>Actuar con honor, lealtad y compromiso con el comando</li>
+    </ul>
+</div>
+
+<div class="contenido" id="contacto">
+    <h2>Únete a nuestro Comando</h2>
+    <a href="https://discord.gg/xQNP9zPrT" target="_blank" class="boton-discord">
+        🎮 ENTRAR AL SERVIDOR OFICIAL
+    </a>
+</div>
+
+<footer>
+    © 2026 United States Military Command<br>
+    "Defense, Leadership, Honor"
+</footer>
+
+</body>
+</html>
